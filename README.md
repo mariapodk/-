@@ -33,6 +33,7 @@
 
 
 Самая эффективная рекламная кампания — TOSjvKcurFlcKJijjpYP;
+<img width="1249" height="617" alt="image" src="https://github.com/user-attachments/assets/6321b3e3-9a24-49f2-ae20-3a5b71a8fd13" />
 
 Оптимальные параметры аудитории: desktop‑устройства, город Islamabad
 
