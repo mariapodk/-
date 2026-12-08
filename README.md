@@ -29,6 +29,8 @@
 Ключевые показатели:
 
 Наиболее целевой источник — link;
+<img width="1235" height="625" alt="image" src="https://github.com/user-attachments/assets/d698a84b-6011-4d8a-89a9-949c9dbda39a" />
+
 
 Самая эффективная рекламная кампания — TOSjvKcurFlcKJijjpYP;
 
