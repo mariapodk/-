@@ -23,7 +23,8 @@
 
 Стоит ли нам увеличивать своё присутствие в соцсетях и давать там больше рекламы?
 
-## Python, pandas, NumPy, matplotlib, scipy.
+## Инструменты:  
+Python, pandas, NumPy, matplotlib, scipy.
 
 ## Анализ показал следующее:
 
